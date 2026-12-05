@@ -1,6 +1,6 @@
 # 💫 About Me:
 ### 👋 Hi, I’m Gemechis Worku<br>
-🚀 **AI & Data Engineer** | Building intelligent, data-driven systems that power enterprise and banking innovation.
+🚀 **AI/ML & Software Engineer** | Building intelligent, data-driven systems that power enterprise and banking innovation.
 <br><br>---<br><br>
 
 ### 🧠What I Do<br>
